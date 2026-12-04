@@ -28,6 +28,7 @@ A collection of awesome places to job hunt for people in tech. Compiled resource
 * DailyRemote: https://dailyremote.com
 * Remotive: https://remotive.io/remote-jobs/software-dev
 * Outsourcely: http://outsourcely.com/remote-web-development-jobs
+* Tivrin: https://tivrin.com/remote
 * Pangian: https://pangian.com/job-travel-remote
 * JustRemote: https://justremote.co/remote-developer-jobs
 * RemoteLeaf: https://remoteleaf.com
