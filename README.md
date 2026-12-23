@@ -32,6 +32,7 @@ A collection of awesome places to job hunt for people in tech. Compiled resource
 * JustRemote: https://justremote.co/remote-developer-jobs
 * RemoteLeaf: https://remoteleaf.com
 * JsJobbs: https://jsjobbs.com/remote-javascript-jobs/
+* JobList.io: https://joblist.io/
 
 ## Startups
 * AngelList: http://angel.co/jobs
